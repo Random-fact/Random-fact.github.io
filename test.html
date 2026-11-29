@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endless Rails – join the test</title>
+<meta name="description" content="Join the closed test of Endless Rails, a calm train-driving simulator for Android.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#0b1017;color:#e9e4d8;font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:620px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px}h1 b{color:#e8a33d}
+p{margin:8px 0}.muted{color:#9fb3c8;font-size:15px}
+nav{display:flex;gap:8px;margin:16px 0}nav button{font:inherit;font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid #2b3a4d;background:#121a24;color:inherit;cursor:pointer}
+nav button[aria-pressed=true]{background:#e8a33d;border-color:#e8a33d;color:#0b1017;font-weight:600}
+ol{padding:0;margin:18px 0;list-style:none;counter-reset:s}
+li{counter-increment:s;background:#121a24;border:1px solid #2b3a4d;border-radius:12px;padding:14px 16px 16px 54px;margin:0 0 12px;position:relative}
+li::before{content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:#e8a33d;color:#0b1017;font-weight:700;text-align:center;line-height:26px;font-size:15px}
+a.btn{display:block;margin-top:10px;padding:13px 16px;border-radius:10px;background:#e8a33d;color:#0b1017;text-decoration:none;font-weight:700;text-align:center}
+a{color:#e8a33d}#warn{display:none;background:#2a2114;border:1px solid #e8a33d;border-radius:12px;padding:14px 16px;margin:16px 0}
+[data-l]{display:none}body.en [data-l=en],body.uk [data-l=uk],body.tr [data-l=tr]{display:block}
+</style>
+</head>
+<body class="en">
+<main>
+<h1>Endless <b>Rails</b></h1>
+<nav aria-label="Language"><button data-set="en">English</button><button data-set="uk">Українська</button><button data-set="tr">Türkçe</button></nav>
+
+<p data-l="en">A calm train-driving simulator for Android. Help me test it for 14 days: it takes about 2 minutes to start.</p>
+<p data-l="uk">Спокійний симулятор машиніста для Android. Допоможіть протестувати його 14 днів: почати – близько 2 хвилин.</p>
+<p data-l="tr">Android için sakin bir tren sürme simülatörü. 14 gün boyunca test etmeme yardım et: başlamak yaklaşık 2 dakika sürer.</p>
+
+<div id="warn">
+<p data-l="en"><b>You are inside another app's browser.</b> Google sign-in may not work here. Open this page in Chrome:</p>
+<p data-l="uk"><b>Ви у браузері всередині іншого застосунку.</b> Вхід у Google тут може не працювати. Відкрийте сторінку в Chrome:</p>
+<p data-l="tr"><b>Başka bir uygulamanın tarayıcısındasın.</b> Google girişi burada çalışmayabilir. Bu sayfayı Chrome'da aç:</p>
+<a class="btn" id="chrome" href="https://random-fact.github.io/test.html">Open in Chrome</a>
+</div>
+
+<ol>
+<li><span data-l="en">Sign in to Google in Chrome with <b>the same account you use in Google Play</b>.</span><span data-l="uk">Увійдіть у Google в Chrome <b>тим самим акаунтом, що в Google Play</b>.</span><span data-l="tr">Chrome'da <b>Google Play'de kullandığın hesapla</b> oturum aç.</span></li>
+<li><span data-l="en">Join the tester group.</span><span data-l="uk">Вступіть у групу тестувальників.</span><span data-l="tr">Test grubuna katıl.</span>
+<a class="btn" href="https://groups.google.com/g/endless-rails-testers">Google Group</a></li>
+<li><span data-l="en">Become a tester and install the game from Google Play.</span><span data-l="uk">Станьте тестувальником і встановіть гру з Google Play.</span><span data-l="tr">Test kullanıcısı ol ve oyunu Google Play'den yükle.</span>
+<a class="btn" href="https://play.google.com/apps/testing/com.endlessrails.game">Google Play</a></li>
+<li><span data-l="en">Please keep the game and stay in the test for <b>14 days</b>. Open it now and then and tell me what is wrong.</span><span data-l="uk">Не видаляйте гру й не виходьте з тестування <b>14 днів</b>. Заходьте час від часу й пишіть, що не так.</span><span data-l="tr">Oyunu silme ve <b>14 gün</b> boyunca testten çıkma. Ara sıra aç ve sorunları bana yaz.</span></li>
+</ol>
+
+<p class="muted" data-l="en">“You don't have permission” on the group page means you are not signed in to Google: go back to step 1. Android phone needed.</p>
+<p class="muted" data-l="uk">«Немає доступу» на сторінці групи означає, що ви не ввійшли в Google: поверніться до кроку 1. Потрібен телефон на Android.</p>
+<p class="muted" data-l="tr">Grup sayfasında “Bu içeriğe erişme izniniz yok” yazıyorsa Google'da oturum açmamışsın demektir: 1. adıma dön. Android telefon gerekir.</p>
+<p class="muted"><a href="privacy-policy.html">Privacy policy</a> · <a href="mailto:akauntspecialnij@gmail.com">akauntspecialnij@gmail.com</a></p>
+</main>
+<script>
+(function () {
+function set(l) { document.body.className = l; document.documentElement.lang = l; document.querySelectorAll('[data-set]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); }); }
+document.querySelectorAll('[data-set]').forEach(function (b) { b.onclick = function () { set(b.dataset.set); }; });
+var n = (navigator.language || 'en').slice(0, 2); set(n === 'uk' || n === 'tr' ? n : 'en');
+/* links opened inside Instagram, Facebook, Telegram and similar apps have no Google sign-in: offer Chrome */
+var ua = navigator.userAgent, android = /Android/i.test(ua), inApp = /Instagram|FBAN|FBAV|FB_IAB|Telegram|TikTok|musical_ly|Snapchat|Line\//i.test(ua) || (android && /; wv\)/.test(ua));
+if (inApp) { document.getElementById('warn').style.display = 'block'; if (android) document.getElementById('chrome').href = 'intent://random-fact.github.io/test.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent('https://random-fact.github.io/test.html') + ';end'; }
+})();
+</script>
+</body>
+</html>
